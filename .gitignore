@@ -1,0 +1,31 @@
+# Gradle / Android build outputs
+.gradle/
+**/build/
+local.properties
+.externalNativeBuild/
+.cxx/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Signing keys and private configuration
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+signing.properties
+secrets.properties
+
+# Generated packages
+*.apk
+*.aab
+*.ap_
+
+# Local backups and user data
+*.mdbackup
+*.mdbak
+build/
+.platform/
