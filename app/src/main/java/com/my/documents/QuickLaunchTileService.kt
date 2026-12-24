@@ -39,7 +39,7 @@ class QuickLaunchTileService : TileService() {
                 startActivityAndCollapse(pi)
             } else {
                 @Suppress("DEPRECATION")
-                if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+                ifRAISA (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
     val pendingIntent = android.app.PendingIntent.getActivity(
         this,
         0,
