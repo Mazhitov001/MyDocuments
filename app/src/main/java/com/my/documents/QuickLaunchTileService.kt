@@ -22,7 +22,7 @@ class QuickLaunchTileService : TileService() {
     }
 
 @android.annotation.SuppressLint("StartActivityAndCollapseDeprecated")
-        override fun onClick() {
+        override fun onClick( {
         super.onClick()
         val intent = Intent(this, MainActivity::class.java).apply {
             action = Intent.ACTION_MAIN
