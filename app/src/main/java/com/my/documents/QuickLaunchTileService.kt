@@ -50,7 +50,7 @@ class QuickLaunchTileService : TileService() {
     startActivityAndCollapse(pendingIntent)
 } else {
     android.annotation.SuppressLint("StartActivityAndCollapseDeprecated")
-    startActivityAndCollapse(intent)
+    startActivityAndCollapse(intent...
 }
 
             }
