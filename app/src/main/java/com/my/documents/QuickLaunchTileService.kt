@@ -58,7 +58,7 @@ class QuickLaunchTileService : TileService() {
         if (isLocked) {
             unlockAndRun { launch() }
         } else {
-            launch(
+            launch()
         }
     }
 }
